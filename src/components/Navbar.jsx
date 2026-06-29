@@ -1,5 +1,6 @@
 import React from 'react'
 import Capsule from './Capsule'
+import Button from './Button'
 
 const Navbar = () => {
   return (
@@ -12,7 +13,7 @@ const Navbar = () => {
             <Capsule content="Events" />
             <Capsule content="Contacts" />
         </ul>
-        <div className="btn">Book now</div>
+        <Button>Book now</Button>
     </div>
   )
 }

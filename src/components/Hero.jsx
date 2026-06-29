@@ -1,5 +1,6 @@
 import React from "react";
 import heroImg from "../assets/image/hero.png";
+import Button from "./Button";
 
 const Hero = () => {
   return (
@@ -13,7 +14,7 @@ const Hero = () => {
           Jion the ultimate tennis experience - where passion meets performance,<br />
           and every swing brings you closer to victory.
         </p>
-        <div className="btn">Start your own journey</div>
+        <Button>Start your own journey</Button>
       </div>
     </div>
   );
